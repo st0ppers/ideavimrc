@@ -27,7 +27,6 @@ opt.autoindent = true
 opt.smartindent = true
 
 -- Search Settings
-opt.spell = true
 opt.spelllang = "en_us"
 opt.ignorecase = true
 opt.smartcase = true
@@ -35,3 +34,9 @@ opt.smartcase = true
 -- -- Folding
 opt.foldmethod = "syntax"
 opt.tw = 200
+
+-- spellcheck prose only, not code
+vim.api.nvim_create_autocmd("FileType", {
+    pattern = { "markdown", "gitcommit", "text" },
+    callback = function() vim.opt_local.spell = true end,
+})

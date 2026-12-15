@@ -7,6 +7,9 @@ return {
     config = function()
         local comment = require("Comment")
         local api = require('Comment.api')
+        -- Comment.nvim's pre_hook below handles commentstring; the plugin's own
+        -- CursorHold autocmd errors in buffers without a treesitter parser.
+        require("ts_context_commentstring").setup({ enable_autocmd = false })
         local ts_context_commentstring = require("ts_context_commentstring.integrations.comment_nvim")
         local esc = vim.api.nvim_replace_termcodes('<ESC>', true, false, true)
 

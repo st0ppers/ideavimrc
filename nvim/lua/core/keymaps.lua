@@ -7,12 +7,11 @@ keymap.set("n", "<leader>x", ":.lua<CR>", { desc = "Source current file" })
 keymap.set("v", "<leader>x", ":lua<CR>", { desc = "Source selection" })
 keymap.set("n", "<leader>nh", ":nohl<CR>", { desc = "Clear search highlights" })
 keymap.set("n", "<leader>a", "gg<S-v>G", { desc = "Select All" })
-keymap.set("n", "gx", ":!open <c-r><c-a><CR>", { desc = "Open url under cursor" })
 
 -- Move window
-keymap.set("n", "<C-H>", "<C-W>h", { desc = "Move cursor to window below" })
-keymap.set("n", "<C-J>", "<C-W>j", { desc = "Move cursor to window above" })
-keymap.set("n", "<C-K>", "<C-W>k", { desc = "Move cursor to window left" })
+keymap.set("n", "<C-H>", "<C-W>h", { desc = "Move cursor to window left" })
+keymap.set("n", "<C-J>", "<C-W>j", { desc = "Move cursor to window below" })
+keymap.set("n", "<C-K>", "<C-W>k", { desc = "Move cursor to window above" })
 keymap.set("n", "<C-L>", "<C-W>l", { desc = "Move cursor to window right" })
 
 -- Alt move
